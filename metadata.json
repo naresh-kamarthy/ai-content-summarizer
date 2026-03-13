@@ -1,0 +1,8 @@
+{
+  "name": "AI Summarizer",
+  "description": "An AI assistant specialized in real-time content summarization across various file formats.",
+  "requestFramePermissions": [
+    "microphone",
+    "clipboard-read"
+  ]
+}
